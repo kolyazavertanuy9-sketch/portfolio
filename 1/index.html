@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-circle"></div>
+            <p class="loader-text">Loading...</p>
+        </div>
+    </div>
+
+    <!-- Theme Switcher -->
+    <button class="theme-toggle" aria-label="Toggle theme">
+        <span class="theme-icon">🌙</span>
+    </button>
+
+    <!-- Available Badge -->
+    <div class="available-badge">
+        <span class="status-dot"></span>
+        <span class="status-text" data-uk="Доступний для замовлень" data-en="Available for hire">Available for hire</span>
+    </div>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" aria-label="Scroll to top">
+        <span>↑</span>
+    </button>
+
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    
+    <nav class="navbar">
+        <div class="logo">Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="#home" data-uk="Головна" data-en="Home" data-de="Startseite" data-ja="ホーム">Home</a></li>
+            <li><a href="#about" data-uk="Про мене" data-en="About" data-de="Über mich" data-ja="私について">About</a></li>
+            <li><a href="#projects" data-uk="Проєкти" data-en="Projects" data-de="Projekte" data-ja="プロジェクト">Projects</a></li>
+            <li><a href="#pricing" data-uk="Ціни" data-en="Pricing" data-de="Preise" data-ja="価格">Pricing</a></li>
+            <li><a href="#contact" data-uk="Контакти" data-en="Contact" data-de="Kontakt" data-ja="お問い合わせ">Contact</a></li>
+        </ul>
+        <div class="lang-switcher">
+            <button class="lang-btn active" data-lang="en">ENG</button>
+            <button class="lang-btn" data-lang="uk">UA</button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="glitch" data-text="Hello, I'm WhiteVine, or just Vine" 
+                data-uk="Привіт, я WhiteVine, ну або ж Вайн"
+                data-en="Hello, I'm WhiteVine, or just Vine"
+                data-de="Hallo, WhiteVine, oder einfach Vine"
+                data-ja="こんにちは、WhiteVine、またはただのVine">Hello, I'm WhiteVine, or just Vine</h1>
+            <p class="subtitle" 
+                data-uk="Створюю сучасні веб-рішення"
+                data-en="Creating modern web solutions"
+                data-de="Erstelle moderne Web-Lösungen"
+                data-ja="モダンなWebソリューションを作成">Creating modern web solutions</p>
+            <a href="#projects" class="cta-button"
+                data-uk="Переглянути роботи"
+                data-en="View Works"
+                data-de="Arbeiten ansehen"
+                data-ja="作品を見る">View Works</a>
+        </div>
+        <div class="hero-bg"></div>
+    </section>
+
+    <section id="stats" class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-uk="0" data-en="0">0</div>
+                    <div class="stat-label" data-uk="Завершених проєктів" data-en="Completed Projects">Completed Projects</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-uk="0" data-en="0">0</div>
+                    <div class="stat-label" data-uk="Задоволених клієнтів" data-en="Happy Clients">Happy Clients</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-uk="∞" data-en="∞">∞</div>
+                    <div class="stat-label" data-uk="Чашок кави" data-en="Cups of Coffee">Cups of Coffee</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-uk="100%" data-en="100%">100%</div>
+                    <div class="stat-label" data-uk="Відданість роботі" data-en="Dedication">Dedication</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title"
+                data-uk="Про мене"
+                data-en="About Me"
+                data-de="Über mich"
+                data-ja="私について">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description"
+                        data-uk="Привіт! Я Вайн, веб-розробник з 2 роками досвіду та 3 роками навчання. Створюю сучасні та стильні сайти, використовуючи HTML, CSS, JavaScript та Python. Зараз починаю свій шлях у фрілансі та вкладаю максимум зусиль у кожен проєкт, щоб результат перевершував очікування. Якщо вам потрібен якісний сайт за доступною ціною — буду радий попрацювати з вами!"
+                        data-en="Hey! I'm Vine, a web developer with 2 years of experience and 3 years of learning. I create modern and stylish websites using HTML, CSS, JavaScript, and Python. I'm now starting my freelance journey and put maximum effort into every project to exceed expectations. If you need a quality website at an affordable price — I'd be happy to work with you!"
+                        data-de="Ich bin Vine, ich habe Erfahrung in der Erstellung von Websites, ich möchte mit meinen Fähigkeiten Geld verdienen, vorerst werde ich auf Freelance üben, ich hoffe, Sie bestellen eine Website bei mir)"
+                        data-ja="私はVineです。ウェブサイト作成の経験があり、自分のスキルで稼ぎたいと思っています。今はフリーランスで練習します。あなたが私にウェブサイトを注文してくれることを願っています)">Hey! I'm Vine, a web developer with 2 years of experience and 3 years of learning. I create modern and stylish websites using HTML, CSS, JavaScript, and Python. I'm now starting my freelance journey and put maximum effort into every project to exceed expectations. If you need a quality website at an affordable price — I'd be happy to work with you!</p>
+                    
+                    <p class="thanks-note"
+                        data-uk="Особлива подяка Re_Step та M1vina за моральну підтримку в Discord войсах! 🙏"
+                        data-en="Special thanks to Re_Step and M1vina for moral support in Discord voice chats! 🙏">Special thanks to Re_Step and M1vina for moral support in Discord voice chats! 🙏</p>
+                    
+                    <h3 class="skills-title" data-uk="Технології" data-en="Technologies">Technologies</h3>
+                    <div class="skills-tech">
+                        <div class="tech-item">
+                            <div class="tech-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 18.178l-4.62-1.256-.328-3.544h2.27l.158 1.844 2.52.667 2.52-.667.26-2.866H6.96l-.635-6.678h11.35l-.227 2.21H8.822l.204 2.256h8.217l-.624 6.778L12 18.178z" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <span>HTML</span>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M4.192 3.143h15.615l-1.42 16.034-6.404 1.812-6.369-1.813L4.192 3.143zM16.9 6.424l-9.8-.002.158 1.949 7.529.002-.189 2.02H9.66l.179 1.913h4.597l-.272 2.62-2.164.598-2.197-.603-.141-1.569h-1.94l.216 2.867L12 17.484l3.995-1.137.905-9.923z" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <span>CSS</span>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3 3h18v18H3V3zm16.525 13.707c-.131-.821-.666-1.511-2.252-2.155-.552-.259-1.165-.438-1.349-.854-.068-.248-.078-.382-.034-.529.113-.484.687-.629 1.137-.495.293.09.563.315.732.676.775-.507.775-.507 1.316-.844-.203-.314-.304-.451-.439-.586-.473-.528-1.103-.798-2.126-.775l-.528.067c-.507.124-.991.395-1.283.754-.855.968-.611 2.655.427 3.354 1.023.765 2.521.933 2.712 1.653.18.878-.652 1.159-1.475 1.058-.607-.136-.945-.439-1.316-1.002l-1.372.788c.157.359.337.517.607.832 1.305 1.316 4.568 1.249 5.153-.754.021-.067.18-.528.056-1.237l.034.049zm-6.737-5.434h-1.686c0 1.453-.007 2.898-.007 4.354 0 .924.047 1.772-.104 2.033-.247.517-.886.451-1.175.359-.297-.146-.448-.349-.623-.641-.047-.078-.082-.146-.095-.146l-1.368.844c.229.473.563.879.994 1.137.641.383 1.502.507 2.404.305.588-.17 1.095-.519 1.358-1.059.384-.697.302-1.553.299-2.509.008-1.541 0-3.083 0-4.635l.003-.042z" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <span>Python</span>
+                        </div>
+                    </div>
+
+                    <h3 class="skills-title" data-uk="Рівень навичок" data-en="Skill Level">Skill Level</h3>
+                    <div class="skills-bars">
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>HTML</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>CSS</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>JavaScript</span>
+                                <span>60%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 60%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>Python</span>
+                                <span>50%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 50%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="skills-title" data-uk="Мови" data-en="Languages">Languages</h3>
+                    <div class="skills">
+                        <div class="skill-item">Англійська 🇬🇧</div>
+                        <div class="skill-item">Українська 🇺🇦</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="process">
+        <div class="container">
+            <h2 class="section-title"
+                data-uk="Процес роботи"
+                data-en="Work Process"
+                data-de="Arbeitsprozess"
+                data-ja="作業プロセス">Work Process</h2>
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">💬</div>
+                    <h3 data-uk="Обговорення" data-en="Discussion">Discussion</h3>
+                    <p data-uk="Обговорюємо ваші ідеї, побажання та вимоги до проєкту" data-en="We discuss your ideas, wishes and project requirements">We discuss your ideas, wishes and project requirements</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">🎨</div>
+                    <h3 data-uk="Дизайн" data-en="Design">Design</h3>
+                    <p data-uk="Створюю макет та узгоджую з вами всі деталі" data-en="I create a mockup and coordinate all details with you">I create a mockup and coordinate all details with you</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">⚙️</div>
+                    <h3 data-uk="Розробка" data-en="Development">Development</h3>
+                    <p data-uk="Пишу код та реалізую всі функції сайту" data-en="I write code and implement all website features">I write code and implement all website features</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">🚀</div>
+                    <h3 data-uk="Здача" data-en="Delivery">Delivery</h3>
+                    <p data-uk="Передаю готовий проєкт та надаю підтримку" data-en="I deliver the finished project and provide support">I deliver the finished project and provide support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title"
+                data-uk="Мої проєкти"
+                data-en="My Projects"
+                data-de="Meine Projekte"
+                data-ja="私のプロジェクト">My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image"></div>
+                    <div class="project-info">
+                        <h3 data-uk="Проєкт 1" data-en="Project 1" data-de="Projekt 1" data-ja="プロジェクト1">Project 1</h3>
+                        <p data-uk="Опис проєкту та використані технології" data-en="Project description and technologies used" data-de="Projektbeschreibung und verwendete Technologien" data-ja="プロジェクトの説明と使用技術">Project description and technologies used</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image"></div>
+                    <div class="project-info">
+                        <h3 data-uk="Проєкт 2" data-en="Project 2" data-de="Projekt 2" data-ja="プロジェクト2">Project 2</h3>
+                        <p data-uk="Опис проєкту та використані технології" data-en="Project description and technologies used" data-de="Projektbeschreibung und verwendete Technologien" data-ja="プロジェクトの説明と使用技術">Project description and technologies used</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image"></div>
+                    <div class="project-info">
+                        <h3 data-uk="Проєкт 3" data-en="Project 3" data-de="Projekt 3" data-ja="プロジェクト3">Project 3</h3>
+                        <p data-uk="Опис проєкту та використані технології" data-en="Project description and technologies used" data-de="Projektbeschreibung und verwendete Technologien" data-ja="プロジェクトの説明と使用技術">Project description and technologies used</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title"
+                data-uk="Ціни"
+                data-en="Pricing"
+                data-de="Preise"
+                data-ja="価格">Pricing</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3 data-uk="Сайт на рівні цього" data-en="Website like this one" data-de="Website wie diese" data-ja="このようなサイト">Website like this one</h3>
+                    <div class="price">1000-2000 ₴</div>
+                    <div class="price-usd">~$25-50</div>
+                    <ul class="features">
+                        <li data-uk="Сучасний дизайн" data-en="Modern design" data-de="Modernes Design" data-ja="モダンなデザイン">Modern design</li>
+                        <li data-uk="Адаптивна верстка" data-en="Responsive layout" data-de="Responsive Layout" data-ja="レスポンシブレイアウト">Responsive layout</li>
+                        <li data-uk="Анімації" data-en="Animations" data-de="Animationen" data-ja="アニメーション">Animations</li>
+                    </ul>
+                </div>
+                <div class="pricing-card">
+                    <h3 data-uk="Бізнес сайт" data-en="Business Website" data-de="Business-Website" data-ja="ビジネスサイト">Business Website</h3>
+                    <div class="price">3000-5000 ₴</div>
+                    <div class="price-usd">~$75-125</div>
+                    <ul class="features">
+                        <li data-uk="Багатосторінковий" data-en="Multi-page" data-de="Mehrseitig" data-ja="複数ページ">Multi-page</li>
+                        <li data-uk="Форми зворотнього зв'язку" data-en="Contact forms" data-de="Kontaktformulare" data-ja="お問い合わせフォーム">Contact forms</li>
+                        <li data-uk="SEO оптимізація" data-en="SEO optimization" data-de="SEO-Optimierung" data-ja="SEO最適化">SEO optimization</li>
+                    </ul>
+                </div>
+                <div class="pricing-card disabled">
+                    <h3 data-uk="Веб-додаток" data-en="Web Application" data-de="Webanwendung" data-ja="Webアプリケーション">Web Application</h3>
+                    <div class="price">5000+ ₴</div>
+                    <div class="price-usd">~$125+</div>
+                    <p class="level-badge" data-uk="Рівня не досягнуто" data-en="Level not reached" data-de="Level nicht erreicht" data-ja="レベル未達成">Level not reached</p>
+                    <ul class="features">
+                        <li data-uk="Інтерактивний функціонал" data-en="Interactive features" data-de="Interaktive Funktionen" data-ja="インタラクティブ機能">Interactive features</li>
+                        <li data-uk="База даних" data-en="Database" data-de="Datenbank" data-ja="データベース">Database</li>
+                        <li data-uk="Авторизація користувачів" data-en="User authentication" data-de="Benutzerauthentifizierung" data-ja="ユーザー認証">User authentication</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2 class="section-title"
+                data-uk="Часті питання"
+                data-en="FAQ"
+                data-de="Häufig gestellte Fragen"
+                data-ja="よくある質問">FAQ</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span data-uk="Скільки часу займає створення сайту?" data-en="How long does it take to create a website?">How long does it take to create a website?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-uk="Зазвичай 3-7 днів, залежно від складності проєкту." data-en="Usually 3-7 days, depending on project complexity.">Usually 3-7 days, depending on project complexity.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span data-uk="Чи надаєте ви підтримку після завершення?" data-en="Do you provide support after completion?">Do you provide support after completion?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-uk="Так, я надаю безкоштовну підтримку протягом 2 тижнів після здачі проєкту." data-en="Yes, I provide free support for 2 weeks after project delivery.">Yes, I provide free support for 2 weeks after project delivery.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span data-uk="Які способи оплати ви приймаєте?" data-en="What payment methods do you accept?">What payment methods do you accept?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-uk="Банківський переказ, і в майбутньому можливо Patreon." data-en="Bank transfer, and possibly Patreon in the future.">Bank transfer, and possibly Patreon in the future.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span data-uk="Чи можу я побачити приклади робіт?" data-en="Can I see examples of your work?">Can I see examples of your work?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-uk="Звісно! Перегляньте секцію 'Проєкти' вище або зв'яжіться зі мною для більш детальної інформації." data-en="Of course! Check the 'Projects' section above or contact me for more details.">Of course! Check the 'Projects' section above or contact me for more details.</p>
+                    </div>
+                </div>
+                <div class="faq-item warning">
+                    <div class="faq-question">
+                        <span data-uk="⚠️ ВАЖЛИВО: Чи допомагаєте з хостингом?" data-en="⚠️ IMPORTANT: Do you help with hosting?">⚠️ IMPORTANT: Do you help with hosting?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-uk="На жаль, я не надаю послуги з налаштування хостингу або підключення сайту до хоста. Я створюю готовий сайт, який ви зможете завантажити на будь-який хостинг самостійно або за допомогою вашого хостинг-провайдера." data-en="Unfortunately, I don't provide hosting setup or website deployment services. I create a ready-to-use website that you can upload to any hosting yourself or with help from your hosting provider.">Unfortunately, I don't provide hosting setup or website deployment services. I create a ready-to-use website that you can upload to any hosting yourself or with help from your hosting provider.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span data-uk="⏰ Який ваш графік роботи?" data-en="⏰ What are your working hours?">⏰ What are your working hours?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="working-hours">
+                            <p data-uk="Будні дні: 16:00 - 23:00 (за київським часом) / 14:00 - 21:00 (GMT)" data-en="Weekdays: 4:00 PM - 11:00 PM (Kyiv time) / 2:00 PM - 9:00 PM (GMT)">Weekdays: 4:00 PM - 11:00 PM (Kyiv time) / 2:00 PM - 9:00 PM (GMT)</p>
+                            <p data-uk="Вихідні: 12:00 - 23:00 (за київським часом) / 10:00 - 21:00 (GMT)" data-en="Weekends: 12:00 PM - 11:00 PM (Kyiv time) / 10:00 AM - 9:00 PM (GMT)">Weekends: 12:00 PM - 11:00 PM (Kyiv time) / 10:00 AM - 9:00 PM (GMT)</p>
+                            <p class="note" data-uk="Я намагаюся відповідати на повідомлення протягом цього часу, але можу бути доступний і в інший час для термінових питань." data-en="I try to respond to messages during these hours, but may be available at other times for urgent matters.">I try to respond to messages during these hours, but may be available at other times for urgent matters.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title"
+                data-uk="Контакти"
+                data-en="Contacts"
+                data-de="Kontakt"
+                data-ja="お問い合わせ">Contacts</h2>
+            <div class="contact-content">
+                <a href="mailto:whitevine697@gmail.com" class="contact-link">whitevine697@gmail.com</a>
+                <div class="social-links">
+                    <a href="https://discord.com/users/whitevine" class="social-link">Discord: @whitevine</a>
+                    <a href="https://t.me/wh1tevine" class="social-link">Telegram: @wh1tevine</a>
+                    <a href="tel:+380639414380" class="social-link">+380 639 414 380</a>
+                    <a href="#" class="social-link" data-uk="☕ На каву" data-en="☕ Patreon">☕ Patreon</a>
+                </div>
+            </div>
+        </div>
+        <div class="corner-image">
+            <img src="https://i.postimg.cc/SjqyHmn3/image.png" alt="Corner decoration">
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-logo">Portfolio</h3>
+                    <p class="footer-text" data-uk="Створюю сучасні веб-рішення для вашого бізнесу" data-en="Creating modern web solutions for your business">Creating modern web solutions for your business</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-uk="Швидкі посилання" data-en="Quick Links">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home" data-uk="Головна" data-en="Home">Home</a></li>
+                        <li><a href="#about" data-uk="Про мене" data-en="About">About</a></li>
+                        <li><a href="#projects" data-uk="Проєкти" data-en="Projects">Projects</a></li>
+                        <li><a href="#pricing" data-uk="Ціни" data-en="Pricing">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-uk="Контакти" data-en="Contact">Contact</h4>
+                    <ul class="footer-contact">
+                        <li>📧 whitevine697@gmail.com</li>
+                        <li>💬 Discord: @whitevine</li>
+                        <li>📱 Telegram: @wh1tevine</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 WhiteVine. <span data-uk="Всі права захищені" data-en="All rights reserved">All rights reserved</span>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
